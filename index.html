@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OkWow Rewards</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0b0b0b;
+      color: white;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    header {
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      padding: 20px 0;
+      background: #000;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-icon {
+      width: 45px;
+      height: 45px;
+      background: #22c55e;
+      color: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .hero {
+      padding: 80px 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 50px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 10px 18px;
+      background: rgba(34,197,94,0.1);
+      border: 1px solid rgba(34,197,94,0.3);
+      color: #22c55e;
+      border-radius: 50px;
+      margin-bottom: 20px;
+      font-size: 14px;
+    }
+
+    h1 {
+      font-size: 55px;
+      line-height: 1.1;
+      margin-bottom: 25px;
+    }
+
+    h1 span {
+      color: #22c55e;
+    }
+
+    .hero p {
+      color: #cfcfcf;
+      margin-bottom: 35px;
+      font-size: 18px;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 400px;
+    }
+
+    .btn {
+      text-decoration: none;
+      text-align: center;
+      padding: 18px;
+      border-radius: 18px;
+      font-weight: bold;
+      transition: 0.2s ease;
+      display: block;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .green {
+      background: #22c55e;
+      color: #000;
+    }
+
+    .white {
+      background: #fff;
+      color: #000;
+    }
+
+    .yellow {
+      background: #facc15;
+      color: #000;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 35px;
+      border-radius: 28px;
+    }
+
+    .feature {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 20px;
+      border-radius: 20px;
+      margin-top: 20px;
+    }
+
+    .feature h3 {
+      color: #22c55e;
+      margin-bottom: 10px;
+    }
+
+    .reviews {
+      padding: 80px 0;
+      background: rgba(255,255,255,0.03);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .review-box {
+      background: #111;
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 25px;
+      border-radius: 25px;
+    }
+
+    .stars {
+      color: gold;
+      margin-bottom: 15px;
+    }
+
+    .cta {
+      padding: 80px 0;
+      text-align: center;
+    }
+
+    .cta-box {
+      background: rgba(34,197,94,0.08);
+      border: 1px solid rgba(34,197,94,0.2);
+      border-radius: 30px;
+      padding: 50px 30px;
+    }
+
+    .cta h2 {
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+
+    footer {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      text-align: center;
+      padding: 30px 20px;
+      color: #aaa;
+      font-size: 14px;
+    }
+
+    @media(max-width:768px) {
+      h1 {
+        font-size: 40px;
+      }
+
+      .cta h2 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container header-content">
+      <div class="logo">
+        <div class="logo-icon">O</div>
+        <div>
+          <h2>OkWow Rewards</h2>
+          <p>Trusted & Verified Offers</p>
+        </div>
+      </div>
+
+      <div>
+        ✔ Secure &nbsp;&nbsp; ✔ Fast Access &nbsp;&nbsp; ✔ Mobile Friendly
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge">⭐ Trending Reward Offers</div>
+
+        <h1>Unlock Premium <span>Reward Offers</span></h1>
+
+        <p>
+          Join thousands of users discovering trusted reward opportunities through a simple and fast signup experience.
+        </p>
+
+        <div class="btn-group">
+          <a href="https://www.af9m8trk.com/TDR116K9/5JY122KX/?s1=mdimran360ac850" class="btn green">OkWow - CashApp $850</a>
+          <a href="https://www.af9m8trk.com/TDR116K9/3AF122KW/?s1=mdimran360ac650%20" class="btn white">OkWow - CashApp $650</a>
+          <a href="#" class="btn yellow">OkWow - Walmart $1,000</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Why Users Choose OkWow</h2>
+
+        <div class="feature">
+          <h3>⚡ Fast Loading</h3>
+          <p>Optimized lightweight landing page for instant loading speed.</p>
+        </div>
+
+        <div class="feature">
+          <h3>🔒 Secure Experience</h3>
+          <p>Modern and trusted interface designed for smooth navigation.</p>
+        </div>
+
+        <div class="feature">
+          <h3>⭐ Verified Offers</h3>
+          <p>Popular reward opportunities trusted by thousands of visitors.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews">
+    <div class="container">
+      <center>
+        <h2 style="font-size:42px;">Positive User Reviews</h2>
+        <p style="margin-top:10px;color:#ccc;">Real user experiences with OkWow reward opportunities.</p>
+      </center>
+
+      <div class="reviews-grid">
+        <div class="review-box">
+          <div class="stars">★★★★★</div>
+          <p>“Very clean landing page and smooth signup experience.”</p>
+          <br>
+          <strong>Jessica M.</strong>
+        </div>
+
+        <div class="review-box">
+          <div class="stars">★★★★★</div>
+          <p>“Fast loading and mobile friendly design. Loved it.”</p>
+          <br>
+          <strong>Daniel R.</strong>
+        </div>
+
+        <div class="review-box">
+          <div class="stars">★★★★★</div>
+          <p>“Professional looking page with easy navigation.”</p>
+          <br>
+          <strong>Ashley T.</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <div class="cta-box">
+        <h2>Start Exploring Reward Offers Today</h2>
+
+        <p style="margin-bottom:35px;color:#ccc;">
+          Choose one of the popular reward offers below and continue to signup.
+        </p>
+
+        <div class="btn-group" style="margin:auto;">
+          <a href="https://www.af9m8trk.com/TDR116K9/5JY122KX/?s1=mdimran360ac850" class="btn green">OkWow - CashApp $850</a>
+          <a href="https://www.af9m8trk.com/TDR116K9/3AF122KW/?s1=mdimran360ac650%20" class="btn white">OkWow - CashApp $650</a>
+          <a href="#" class="btn yellow">OkWow - Walmart $1,000</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 OkWow Rewards. All Rights Reserved.</p>
+    <p style="margin-top:8px;">Offers may be subject to eligibility requirements and terms.</p>
+  </footer>
+
+</body>
+</html>
